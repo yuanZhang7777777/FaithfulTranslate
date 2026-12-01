@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FaithfulTranslate</title><link rel="stylesheet" href="common.css"><style>body{width:360px}main{padding:22px;margin:0}.card{padding:16px;margin:16px 0}h1{font-size:24px;margin:20px 0 8px}button.wide{width:100%;text-align:left;margin:5px 0}.tools{display:grid;grid-template-columns:1fr 1fr;gap:8px}.footer{font-size:12px}.eyebrow{margin-top:18px}</style></head><body><main>
+<div class="row between"><div class="brand"><span class="mark">FT</span>FaithfulTranslate</div><span class="pill">原型 0.1</span></div>
+<h1>留住原意，读得顺畅。</h1><p id="connection" class="muted">正在读取设置…</p>
+<button class="primary wide" id="translate-page">翻译 / 暂停当前网页</button><button class="wide" id="restore-page">恢复原文 · 移除译文</button>
+<section class="card"><h2>继续阅读</h2><div class="tools"><button id="pdf">打开 PDF</button><button id="native-subtitles">读取视频字幕</button></div><div class="divider"></div><label for="subtitle-file">为当前视频导入 SRT / VTT</label><input id="subtitle-file" type="file" accept=".srt,.vtt"><small>支持可读取的原生字幕轨道。网站未开放轨道时，可导入字幕文件。</small><button id="stop-subtitles" class="wide">关闭双语字幕</button><button id="export-subtitles" class="wide">导出已翻译字幕</button></section>
+<p id="status" class="status" role="status" aria-live="polite"></p><div class="row between footer"><span class="muted">使用自己的模型 API</span><button id="options">设置</button></div>
+</main><script type="module" src="popup.js"></script></body></html>

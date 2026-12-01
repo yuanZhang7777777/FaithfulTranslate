@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "FaithfulTranslate · 忠实翻译",
+  "version": "0.1.0",
+  "description": "用自己的 API 阅读网页、PDF 和双语字幕。",
+  "minimum_chrome_version": "154",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "optional_host_permissions": ["https://*/*", "http://localhost/*", "http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "FaithfulTranslate" },
+  "options_page": "options.html",
+  "content_security_policy": { "extension_pages": "script-src 'self'; object-src 'none'" }
+}

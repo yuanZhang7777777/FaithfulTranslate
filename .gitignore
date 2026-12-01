@@ -1,0 +1,8 @@
+node_modules/
+dist/
+deliverables/
+.test-build/
+test-results/
+.env*
+.DS_Store
+Thumbs.db

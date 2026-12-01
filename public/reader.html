@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDF 双语阅读 · Faithful Translate</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="reader.css">
+</head>
+<body>
+  <main class="reader">
+    <header class="reader-heading">
+      <div><p class="eyebrow">FAITHFUL TRANSLATE</p><h1>PDF 双语阅读</h1></div>
+      <a href="options.html" target="_blank" rel="noopener">翻译设置</a>
+    </header>
+    <p>原始页面与提取段落并排核对。文件在本机读取，点击翻译后仅发送文本与相邻页上下文至所配置的服务。</p>
+    <section class="reader-controls" aria-label="文件与页码">
+      <label for="pdf-file">选择文字 PDF（最大 100 MB） <input id="pdf-file" type="file" accept="application/pdf,.pdf"></label>
+      <div class="page-controls">
+        <button id="previous" disabled type="button" aria-label="上一页">← 上一页</button>
+        <span id="page-label" aria-live="polite">未选择文件</span>
+        <button id="next" disabled type="button" aria-label="下一页">下一页 →</button>
+        <button id="translate-page" disabled type="button">翻译本页</button>
+        <button id="pause" disabled type="button">暂停</button>
+      </div>
+    </section>
+    <p id="reader-status" role="status" aria-live="polite">请选择 PDF。重新选择同一文件会恢复上次页码。</p>
+    <p class="reader-note">暂停会停止后续批次；已发送的请求可能继续完成并计费。复杂分栏、表格和公式请以原页为准；扫描件需 OCR，本版暂不支持。</p>
+    <div class="reader-grid">
+      <section class="original-panel" aria-label="PDF 原始页面"><h2>原始页面</h2><div id="pdf-canvas" class="canvas-container"><p class="empty-state">原页将在这里显示</p></div></section>
+      <section class="text-panel" aria-label="段落对照"><h2>段落对照</h2><div id="pdf-blocks"><p class="empty-state">提取后可逐段核对，再翻译本页。</p></div></section>
+    </div>
+  </main>
+  <script type="module" src="reader.js"></script>
+</body>
+</html>
